@@ -44,7 +44,7 @@ cf24e8180ee7e23a["Skong/Pasted image 20250908085423.png"]
 b730afbc234cd1fc["After reaching their objective and finishing their pilgrimage, some pilgrims start to question why things are the way it is, almost like they didn't have a concrete objective to begin with. Why did their pilgrimage started to begin with? A promise of a better life? But that's too simple...![Pasted image 20250908104454.png](/img/user/Skong/Pasted%20image%2020250908104454.png)"]
 fadafdb15eca3932["Monument of the Weaversong![Pasted image 20250907185800.png](/img/user/Skong/Pasted%20image%2020250907185800.png)"]
 15f9176008f8bece["Skong/Pasted image 20250906113215.png"]
-d2d7d94a5f9a365e[""Reclaim the future of our haunted kingdom", that confirms that the Weaver were the rulling force in ages long gone, they want Hornet to reclaim it? Was this why they wanted a child of the White King"]
+d2d7d94a5f9a365e["'Reclaim the future of our haunted kingdom', that confirms that the Weaver were the rulling force in ages long gone, they want Hornet to reclaim it? Was this why they wanted a child of the White King"]
 ff3024d1dd28708c["Doors leading to Weaver ruins![Pasted image 20250908090356.png](/img/user/Skong/Pasted%20image%2020250908090356.png)"]
 2b6e136c53f7a33b["But for what purpose they serve?"]
 5ef5c104e97403b4["Deep Docks"]
@@ -129,7 +129,7 @@ d09bffa852733256["Skong/Pasted image 20250908102952.png"]
 1974c6034430930d["Skong/Pasted image 20250908110511.png"]
 74655ca35d2dc76e["The sculptures asked for a 3 fold song, whose parts were entrusted to the 3 cores of the Citadel.
 
-"To rise above and see our Pilgrimage's end" we need:
+'To rise above and see our Pilgrimage's end' we need:
 
 The song of the architects, at the core of the Citadel.
 
