@@ -2,6 +2,7 @@
 {"dg-publish":true,"permalink":"/silksong/"}
 ---
 
+```mermaid
 graph TB
 28f9506a0aa5037c["Flick The Fixer"]
 e34852a35189dfb9["Little Pilgrim"]
@@ -332,3 +333,4 @@ linkStyle 49 stroke:#53dfdd
 linkStyle 50 stroke:#53dfdd
 linkStyle 51 stroke:#44cf6e
 linkStyle 52 stroke:#ff00ea
+```
